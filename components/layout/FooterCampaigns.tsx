@@ -35,7 +35,7 @@ export default function FooterCampaigns() {
                             <h4 className="elementor-icon-box-title">
                               <span>Contact us:</span>
                             </h4>
-                            <p className="elementor-icon-box-description">info@KidHope.com</p>
+                            <p className="elementor-icon-box-description">info@beinghope.org</p>
                           </div>
                         </div>
                       </div>
@@ -54,7 +54,7 @@ export default function FooterCampaigns() {
                             <h4 className="elementor-icon-box-title">
                               <span>Call Anytime:</span>
                             </h4>
-                            <p className="elementor-icon-box-description">888 99 0032</p>
+                            <p className="elementor-icon-box-description">+91 9032251379</p>
                           </div>
                         </div>
                       </div>
