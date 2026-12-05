@@ -15,9 +15,9 @@ export default function Section01WeReHere() {
                 <div className="elementor-icon-box-wrapper">
                   <div className="elementor-icon-box-content">
                     <h3 className="elementor-icon-box-title">
-                      <span>Emergency Helpline</span>
+                      <span> Contact us</span>
                     </h3>
-                    <p className="elementor-icon-box-description">+(40) 800 0246 888</p>
+                    <p className="elementor-icon-box-description"> +91 9032251379</p>
                   </div>
                 </div>
               </div>
@@ -41,7 +41,7 @@ export default function Section01WeReHere() {
                     <h3 className="elementor-icon-box-title">
                       <span>Require information about a trip?</span>
                     </h3>
-                    <p className="elementor-icon-box-description">support@example.com</p>
+                    <p className="elementor-icon-box-description">info@beinghope.org</p>
                   </div>
                 </div>
               </div>
