@@ -75,11 +75,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"6220\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$6,220</strong>
+                                      <strong>₹6,220</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 15000\n}"}>
                                       Raise:{" "}
-                                      <strong>$15,000</strong>
+                                      <strong>₹15,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -125,11 +125,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"9800\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$9,800</strong>
+                                      <strong>₹9,800</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 14000\n}"}>
                                       Raise:{" "}
-                                      <strong>$14,000</strong>
+                                      <strong>₹14,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -177,11 +177,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"5340\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$5,340</strong>
+                                      <strong>₹5,340</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 6000\n}"}>
                                       Raise:{" "}
-                                      <strong>$6,000</strong>
+                                      <strong>₹6,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -227,11 +227,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"7660\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$7,660</strong>
+                                      <strong>₹7,660</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 7000\n}"}>
                                       Raise:{" "}
-                                      <strong>$7,000</strong>
+                                      <strong>₹7,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -279,11 +279,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"5080\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$5,080</strong>
+                                      <strong>₹5,080</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 6000\n}"}>
                                       Raise:{" "}
-                                      <strong>$6,000</strong>
+                                      <strong>₹6,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -331,11 +331,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"6510\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$6,510</strong>
+                                      <strong>₹6,510</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 12000\n}"}>
                                       Raise:{" "}
-                                      <strong>$12,000</strong>
+                                      <strong>₹12,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -383,11 +383,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"7180\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$7,180</strong>
+                                      <strong>₹7,180</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 7000\n}"}>
                                       Raise:{" "}
-                                      <strong>$7,000</strong>
+                                      <strong>₹7,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -433,11 +433,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"7920\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$7,920</strong>
+                                      <strong>₹7,920</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 10000\n}"}>
                                       Raise:{" "}
-                                      <strong>$10,000</strong>
+                                      <strong>₹10,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -485,11 +485,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"14970\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$14,970</strong>
+                                      <strong>₹14,970</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 15000\n}"}>
                                       Raise:{" "}
-                                      <strong>$15,000</strong>
+                                      <strong>₹15,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -537,11 +537,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"8510\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$8,510</strong>
+                                      <strong>₹8,510</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 14000\n}"}>
                                       Raise:{" "}
-                                      <strong>$14,000</strong>
+                                      <strong>₹14,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -589,11 +589,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"7310\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$7,310</strong>
+                                      <strong>₹7,310</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 7500\n}"}>
                                       Raise:{" "}
-                                      <strong>$7,500</strong>
+                                      <strong>₹7,500</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -641,11 +641,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"12060\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$12,060</strong>
+                                      <strong>₹12,060</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 6000\n}"}>
                                       Raise:{" "}
-                                      <strong>$6,000</strong>
+                                      <strong>₹6,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -693,11 +693,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"6220\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$6,220</strong>
+                                      <strong>₹6,220</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 15000\n}"}>
                                       Raise:{" "}
-                                      <strong>$15,000</strong>
+                                      <strong>₹15,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -743,11 +743,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"9800\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$9,800</strong>
+                                      <strong>₹9,800</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 14000\n}"}>
                                       Raise:{" "}
-                                      <strong>$14,000</strong>
+                                      <strong>₹14,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -795,11 +795,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"5340\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$5,340</strong>
+                                      <strong>₹5,340</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 6000\n}"}>
                                       Raise:{" "}
-                                      <strong>$6,000</strong>
+                                      <strong>₹6,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -845,11 +845,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"7660\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$7,660</strong>
+                                      <strong>₹7,660</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 7000\n}"}>
                                       Raise:{" "}
-                                      <strong>$7,000</strong>
+                                      <strong>₹7,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -897,11 +897,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"5080\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$5,080</strong>
+                                      <strong>₹5,080</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 6000\n}"}>
                                       Raise:{" "}
-                                      <strong>$6,000</strong>
+                                      <strong>₹6,000</strong>
                                     </span>
                                   </div>
                                 </div>
@@ -949,11 +949,11 @@ export default function Section07WeNeedYour() {
                                   <div className="raised-inner">
                                     <span className="goal-text" data-amounts={"{\n    \"USD\": \"6510\"\n}"}>
                                       Goal:{" "}
-                                      <strong>$6,510</strong>
+                                      <strong>₹6,510</strong>
                                     </span>
                                     <span className="income" data-amounts={"{\n    \"USD\": 12000\n}"}>
                                       Raise:{" "}
-                                      <strong>$12,000</strong>
+                                      <strong>₹12,000</strong>
                                     </span>
                                   </div>
                                 </div>
