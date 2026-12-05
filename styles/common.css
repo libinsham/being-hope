@@ -1,0 +1,618 @@
+/*! This file is auto-generated */
+.givewp-campaign-selector__submit:hover:not(:disabled){cursor:pointer;filter:brightness(1.2)}
+@keyframes modal-fade{0%{opacity:0}to{opacity:1}}@keyframes modal-zoom{0%{transform:scale(.8)}to{transform:scale(1)}}.givewp-entity-selector__submit:hover:not(:disabled){cursor:pointer;filter:brightness(1.2)}.givewp-campaign-selector__submit:hover:not(:disabled){cursor:pointer;filter:brightness(1.2)}
+.hentry .entry-content p.has-drop-cap:not(:focus)::first-letter,.editor-styles-wrapper p.has-drop-cap:not(:focus)::first-letter{margin:0.15em 0.15em 0 0;font-size:3.7065595576em}
+:where(body){margin:0}body{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px}
+body{--container-max-width:1410px}.e-con{--container-max-width:1410px}
+/*! elementor-icons - v5.44.0 - 01-09-2025 */@keyframes a{0%{transform:rotate(0deg)}to{transform:rotate(359deg)}}
+/*!
+ * Font Awesome Free 5.15.3 by @fontawesome - https://fontawesome.com
+ * License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License)
+ */@font-face{font-family:"Font Awesome 5 Brands";font-style:normal;font-weight:400;src:url(/assets/142696d43851.woff2)format("woff2")}.fab{font-family:"Font Awesome 5 Brands";font-weight:400}
+@layer wp-ui{@layer utilities,components,compositions,overrides;@layer utilities;}
+@layer wp-ui{@layer utilities,components,compositions,overrides;@layer components;}
+._2c0831b0499dbd6e__a:is(:hover,:focus,:active){border-radius:var(--_gcd-a-border-radius,0);box-shadow:var(--_gcd-a-box-shadow,none);color:var(--_gcd-a-color,inherit);outline:var(--_gcd-a-outline,0 solid transparent);transition:var(--_gcd-a-transition,none)}
+@layer wp-ui{@layer utilities,components,compositions,overrides;@layer components;@layer compositions;}
+@layer wp-ui{@layer utilities,components,compositions,overrides;@layer utilities{.c5cb3ee4bddaa8e4__outset-ring--focus-within-visible:focus-within:has(:focus-visible){--_gcd-a-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9));outline-offset:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px))}._970d04df7376df67__outset-ring--focus-within-except-active:focus-within:not(:has(:active)),.e25b2bdd7aa21721__outset-ring--focus-except-active:focus:not(:active){@include mixins.focus-ring();}}}
+@layer wp-ui{@layer utilities,components,compositions,overrides;@layer utilities;}@layer wp-ui{@layer utilities,components,compositions,overrides;@layer utilities;}
+.sf-hidden{display:none!important}
+.elementor-1129 .elementor-element.elementor-element-69e3439{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-flex-grow:1;--flex-wrap-mobile:wrap;--row-gap:0px;--column-gap:40px;--padding-top:50px;--padding-bottom:50px;--padding-left:0px;--padding-right:0px}.elementor-1129 .elementor-element.elementor-element-69e3439:not(.elementor-motion-effects-element-type-background){background-color:#EDF6EC}.elementor-1129 .elementor-element.elementor-element-34e0494{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-flex-grow:0;--flex-wrap-mobile:wrap;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px}.elementor-widget-image-box:has(:hover) .elementor-image-box-title,.elementor-widget-image-box:has(:focus) .elementor-image-box-title{color:var(--e-global-color-primary)}.elementor-1129 .elementor-element.elementor-element-09cff8f.elementor-position-top .elementor-image-box-img{margin-bottom:18px}.elementor-1129 .elementor-element.elementor-element-09cff8f .elementor-image-box-title{margin-bottom:0px;font-family:"Inter",Sans-serif;font-size:18px;font-weight:600;line-height:24px;color:var(--e-global-color-secondary)}.elementor-1129 .elementor-element.elementor-element-09cff8f .elementor-image-box-img img{border-style:solid;border-width:1px 1px 1px 1px;border-color:#E5E2DF;border-radius:4px;transition-duration:0.3s}.elementor-1129 .elementor-element.elementor-element-ffad6f4{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-flex-grow:0;--flex-wrap-mobile:wrap;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px}.elementor-1129 .elementor-element.elementor-element-fc7392f.elementor-position-top .elementor-image-box-img{margin-bottom:18px}.elementor-1129 .elementor-element.elementor-element-fc7392f .elementor-image-box-title{margin-bottom:0px;font-family:"Inter",Sans-serif;font-size:18px;font-weight:600;line-height:24px;color:var(--e-global-color-secondary)}.elementor-1129 .elementor-element.elementor-element-fc7392f .elementor-image-box-img img{border-style:solid;border-width:1px 1px 1px 1px;border-color:#E5E2DF;border-radius:4px;transition-duration:0.3s}.elementor-1129 .elementor-element.elementor-element-70619f7{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-flex-grow:0;--flex-wrap-mobile:wrap;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px}.elementor-1129 .elementor-element.elementor-element-fa87c0c.elementor-position-top .elementor-image-box-img{margin-bottom:18px}.elementor-1129 .elementor-element.elementor-element-fa87c0c .elementor-image-box-title{margin-bottom:0px;font-family:"Inter",Sans-serif;font-size:18px;font-weight:600;line-height:24px;color:var(--e-global-color-secondary)}.elementor-1129 .elementor-element.elementor-element-fa87c0c .elementor-image-box-img img{border-style:solid;border-width:1px 1px 1px 1px;border-color:#E5E2DF;border-radius:4px;transition-duration:0.3s}.elementor-1129 .elementor-element.elementor-element-485de18{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-flex-grow:0;--flex-wrap-mobile:wrap;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px}.elementor-1129 .elementor-element.elementor-element-4a58c85.elementor-position-top .elementor-image-box-img{margin-bottom:18px}.elementor-1129 .elementor-element.elementor-element-4a58c85 .elementor-image-box-title{margin-bottom:0px;font-family:"Inter",Sans-serif;font-size:18px;font-weight:600;line-height:24px;color:var(--e-global-color-secondary)}.elementor-1129 .elementor-element.elementor-element-4a58c85 .elementor-image-box-img img{border-style:solid;border-width:1px 1px 1px 1px;border-color:#E5E2DF;border-radius:4px;transition-duration:0.3s}@media (min-width:768px){.elementor-1129 .elementor-element.elementor-element-69e3439{--content-width:1240px}.elementor-1129 .elementor-element.elementor-element-34e0494{--width:25%}.elementor-1129 .elementor-element.elementor-element-ffad6f4{--width:25%}.elementor-1129 .elementor-element.elementor-element-70619f7{--width:25%}.elementor-1129 .elementor-element.elementor-element-485de18{--width:25%}}@media (max-width:1200px){.elementor-1129 .elementor-element.elementor-element-69e3439{--row-gap:0px;--column-gap:30px;--padding-top:50px;--padding-bottom:50px;--padding-left:30px;--padding-right:30px}}@media (max-width:767px){.elementor-1129 .elementor-element.elementor-element-09cff8f .elementor-image-box-img{margin-bottom:18px}.elementor-1129 .elementor-element.elementor-element-fc7392f .elementor-image-box-img{margin-bottom:18px}.elementor-1129 .elementor-element.elementor-element-fa87c0c .elementor-image-box-img{margin-bottom:18px}.elementor-1129 .elementor-element.elementor-element-4a58c85 .elementor-image-box-img{margin-bottom:18px}}
+.elementor-widget-image-box .elementor-image-box-content{width:100%}@media (min-width:768px){.elementor-widget-image-box.elementor-position-top .elementor-image-box-img{margin:auto}}@media (max-width:767px){.elementor-widget-image-box .elementor-image-box-img{margin-left:auto!important;margin-right:auto!important}}.elementor-widget-image-box .elementor-image-box-img{display:inline-block}.elementor-widget-image-box .elementor-image-box-img img{display:block;line-height:0}.elementor-widget-image-box .elementor-image-box-title a{color:inherit}.elementor-widget-image-box .elementor-image-box-wrapper{text-align:center}
+.elementor-widget-social-icons.elementor-grid-0 .elementor-widget-container{font-size:0;line-height:1}.elementor-widget-social-icons .elementor-grid{grid-column-gap:var(--grid-column-gap,5px);grid-row-gap:var(--grid-row-gap,5px);grid-template-columns:var(--grid-template-columns);justify-content:var(--justify-content,center);justify-items:var(--justify-content,center)}.elementor-icon.elementor-social-icon{font-size:var(--icon-size,25px);height:calc(var(--icon-size,25px) + 2*var(--icon-padding,.5em));line-height:var(--icon-size,25px);width:calc(var(--icon-size,25px) + 2*var(--icon-padding,.5em))}.elementor-social-icon{align-items:center;cursor:pointer;justify-content:center;text-align:center}.elementor-social-icon:last-child{margin:0}.elementor-social-icon:hover{color:#fff;opacity:.9}
+
+
+/* =========================================================
+   BEING HOPE - RESPONSIVE LAYOUT + SINGLE MOBILE NAVIGATION
+   ========================================================= */
+
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+img, video, iframe, svg {
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+#page, #content, #primary, #main, .site-main,
+.elementor, .elementor-section, .e-con, .e-con-inner,
+.elementor-widget, .elementor-widget-container {
+  min-width: 0;
+  max-width: 100%;
+}
+
+#content .col-full,
+.site-content .col-full,
+.footer-width-fixer,
+.header-width-fixer {
+  width: 100%;
+  max-width: 1410px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.elementor .e-con-boxed > .e-con-inner {
+  width: min(calc(100% - 48px), 1410px);
+  max-width: 1410px;
+  margin-inline: auto;
+}
+
+/* The legacy Kidhope off-canvas menu was removed from BodyExtras.
+   Keep its old selectors disabled in case old markup is reintroduced. */
+.kidhope-mobile-nav,
+.kidhope-language-switcher-mobile,
+.kidhope-overlay {
+  display: none !important;
+}
+
+/* New responsive navigation */
+.bh-mobile-trigger,
+.bh-mobile-layer {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  #masthead {
+    position: relative;
+    z-index: 1000;
+    width: 100%;
+    background: #fff;
+  }
+
+  #masthead .elementor-element-edf2adc {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 16px;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 82px;
+    padding: 14px 24px !important;
+  }
+
+  #masthead .elementor-element-d64bd65,
+  #masthead .elementor-element-2434fe4 {
+    width: auto !important;
+    max-width: 100%;
+    min-width: 0;
+    flex: 0 1 auto;
+  }
+
+  #masthead .kidhope-site-logo-img {
+    display: block;
+    width: clamp(150px, 42vw, 210px);
+    max-width: 100%;
+    height: auto;
+  }
+
+  #masthead .elementor-widget-kidhope-nav-menu,
+  #masthead .elementor-element-9397a5a,
+  #masthead .elementor-element-33e35d8 {
+    display: none !important;
+  }
+
+  .bh-mobile-trigger {
+    position: absolute;
+    top: 19px;
+    right: 18px;
+    display: flex;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    padding: 10px 7px;
+    margin-left: auto;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #0B4E3D;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+    z-index: 1002;
+  }
+
+  .bh-mobile-trigger span {
+    display: block;
+    width: 27px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+  }
+
+  .bh-mobile-layer {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+  }
+
+  .bh-mobile-backdrop {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: rgba(0, 0, 0, .48);
+  }
+
+  .bh-mobile-drawer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: min(88vw, 390px);
+    height: 100%;
+    height: 100dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 22px 24px 32px;
+    background: #fff;
+    box-shadow: -12px 0 40px rgba(0, 0, 0, .12);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .bh-mobile-drawer-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 0 20px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #e8ece9;
+    color: #0B4E3D;
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  .bh-mobile-drawer-head button {
+    width: 40px;
+    height: 40px;
+    border: 0;
+    background: transparent;
+    color: #0B4E3D;
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .bh-mobile-drawer > a,
+  .bh-mobile-group > button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 54px;
+    padding: 14px 2px;
+    border: 0;
+    border-bottom: 1px solid #e8ece9;
+    background: transparent;
+    color: #183b30;
+    font: inherit;
+    font-size: 16px;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .bh-mobile-group > button span {
+    color: #0B4E3D;
+    font-size: 20px;
+  }
+
+  .bh-mobile-submenu {
+    display: flex;
+    flex-direction: column;
+    padding: 4px 0 8px 16px;
+    background: #f7faf8;
+  }
+
+  .bh-mobile-submenu a {
+    display: block;
+    padding: 12px 4px;
+    color: #40584e;
+    font-size: 15px;
+    text-decoration: none;
+  }
+
+  .bh-mobile-drawer > a.bh-mobile-donate {
+    min-height: 52px;
+    justify-content: space-between;
+    margin-top: 22px;
+    padding: 14px 18px;
+    border: 0;
+    border-radius: 28px;
+    background: #0B4E3D;
+    color: #fff;
+  }
+}
+
+@media (max-width: 767px) {
+  body {
+    font-size: 15px;
+  }
+
+  #content .col-full,
+  .site-content .col-full,
+  .elementor .e-con-boxed > .e-con-inner {
+    width: calc(100% - 36px) !important;
+    max-width: none !important;
+  }
+
+  #page .site-content {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .elementor .e-con.e-flex {
+    --flex-wrap: wrap !important;
+  }
+
+  .elementor .e-con.e-parent {
+    max-width: 100%;
+  }
+
+  .elementor .e-con.e-child,
+  .elementor .elementor-widget,
+  .elementor .elementor-widget-container {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .elementor h1 {
+    font-size: clamp(30px, 8vw, 42px);
+    line-height: 1.12;
+  }
+
+  .elementor h2 {
+    font-size: clamp(25px, 6.5vw, 34px);
+    line-height: 1.18;
+  }
+
+  .elementor h3 {
+    font-size: clamp(21px, 5.5vw, 28px);
+    line-height: 1.2;
+  }
+
+  .elementor p {
+    overflow-wrap: anywhere;
+  }
+
+  .elementor .elementor-button,
+  .elementor a.elementor-button {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .elementor .elementor-widget-image img,
+  .elementor .elementor-widget-image-box img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .elementor .elementor-widget-google_maps iframe,
+  .elementor iframe {
+    max-width: 100%;
+  }
+
+  #colophon .e-con-boxed > .e-con-inner {
+    width: calc(100% - 36px) !important;
+  }
+
+  #colophon .elementor-widget,
+  #colophon .elementor-widget-container {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 390px) {
+  #masthead .elementor-element-edf2adc {
+    min-height: 74px;
+    padding: 12px 16px !important;
+  }
+
+  #masthead .kidhope-site-logo-img {
+    width: min(43vw, 175px);
+  }
+
+  .bh-mobile-drawer {
+    width: min(92vw, 360px);
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  #content .col-full,
+  .site-content .col-full,
+  .elementor .e-con-boxed > .e-con-inner {
+    width: calc(100% - 28px) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  #colophon .elementor-1098 .e-con-inner,
+  #colophon .elementor-242 .e-con-inner,
+  #colophon .elementor-244 .e-con-inner {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+
+  #colophon .elementor-1098 .e-con-child,
+  #colophon .elementor-242 .e-con-child,
+  #colophon .elementor-244 .e-con-child {
+    width: 100% !important;
+    max-width: 100%;
+    min-width: 0;
+    flex: 1 1 100%;
+  }
+
+  #colophon .elementor-widget,
+  #colophon .elementor-widget-container,
+  #colophon .elementor-icon-list-items {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .header-width-fixer .e-con-boxed > .e-con-inner {
+    width: calc(100% - 36px) !important;
+  }
+}
+
+
+/* =========================================================
+   BEING HOPE - FINAL HEADER / LOGO ALIGNMENT FIX
+   Keep the logo on the LEFT and prevent SVG full-width scaling.
+   These rules intentionally come last to override older rules.
+========================================================= */
+
+/* Desktop header layout */
+@media (min-width: 1025px) {
+  #masthead .elementor-element-edf2adc {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 32px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* Logo column stays fixed on the left */
+  #masthead .elementor-element-d64bd65 {
+    display: flex !important;
+    flex: 0 0 240px !important;
+    width: 240px !important;
+    max-width: 240px !important;
+    min-width: 0 !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    margin: 0 !important;
+  }
+
+  #masthead .kidhope-site-logo,
+  #masthead .kidhope-site-logo-set,
+  #masthead .kidhope-site-logo-container {
+    display: block !important;
+    width: 240px !important;
+    max-width: 240px !important;
+    margin: 0 !important;
+    text-align: left !important;
+  }
+
+  #masthead img.kidhope-site-logo-img {
+    display: block !important;
+    width: 240px !important;
+    min-width: 0 !important;
+    max-width: 240px !important;
+    height: auto !important;
+    max-height: 65px !important;
+    margin: 0 !important;
+    object-fit: contain !important;
+    object-position: left center !important;
+  }
+
+  /* Navigation occupies the space after the logo */
+  #masthead .elementor-element-2434fe4 {
+    flex: 1 1 auto !important;
+    width: auto !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Header actions stay at the far right */
+  #masthead .elementor-element-33e35d8 {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    max-width: none !important;
+    margin-left: auto !important;
+  }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1024px) {
+  #masthead .elementor-element-edf2adc {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 16px !important;
+  }
+
+  #masthead .elementor-element-d64bd65 {
+    display: flex !important;
+    flex: 0 0 190px !important;
+    width: 190px !important;
+    max-width: 190px !important;
+    justify-content: flex-start !important;
+    margin: 0 !important;
+  }
+
+  #masthead .kidhope-site-logo,
+  #masthead .kidhope-site-logo-set,
+  #masthead .kidhope-site-logo-container {
+    width: 190px !important;
+    max-width: 190px !important;
+    margin: 0 !important;
+    text-align: left !important;
+  }
+
+  #masthead img.kidhope-site-logo-img {
+    display: block !important;
+    width: 190px !important;
+    max-width: 190px !important;
+    height: auto !important;
+    max-height: 55px !important;
+    margin: 0 !important;
+    object-fit: contain !important;
+    object-position: left center !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  #masthead .elementor-element-edf2adc {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
+    min-height: 76px !important;
+    padding: 10px 16px !important;
+  }
+
+  #masthead .elementor-element-d64bd65 {
+    display: flex !important;
+    flex: 0 0 155px !important;
+    width: 155px !important;
+    max-width: 155px !important;
+    min-width: 0 !important;
+    justify-content: flex-start !important;
+    margin: 0 !important;
+  }
+
+  #masthead .kidhope-site-logo,
+  #masthead .kidhope-site-logo-set,
+  #masthead .kidhope-site-logo-container {
+    display: block !important;
+    width: 155px !important;
+    max-width: 155px !important;
+    margin: 0 !important;
+    text-align: left !important;
+  }
+
+  #masthead img.kidhope-site-logo-img {
+    display: block !important;
+    width: 155px !important;
+    min-width: 0 !important;
+    max-width: 155px !important;
+    height: auto !important;
+    max-height: 48px !important;
+    margin: 0 !important;
+    object-fit: contain !important;
+    object-position: left center !important;
+  }
+
+  /* Keep the hamburger at the right edge */
+  #masthead .bh-mobile-trigger {
+    position: absolute !important;
+    top: 16px !important;
+    right: 16px !important;
+    left: auto !important;
+    margin: 0 !important;
+  }
+}
+
+/* Very small mobile screens */
+@media (max-width: 390px) {
+  #masthead .elementor-element-edf2adc {
+    justify-content: flex-start !important;
+    padding: 10px 14px !important;
+  }
+
+  #masthead .elementor-element-d64bd65,
+  #masthead .kidhope-site-logo,
+  #masthead .kidhope-site-logo-set,
+  #masthead .kidhope-site-logo-container {
+    width: 135px !important;
+    max-width: 135px !important;
+    flex-basis: 135px !important;
+  }
+
+  #masthead img.kidhope-site-logo-img {
+    width: 135px !important;
+    max-width: 135px !important;
+    max-height: 44px !important;
+  }
+}
+
+/* ---------- Desktop dropdown menus (About Us / Our Works) ---------- */
+#masthead .primary-navigation .menu > li { position: relative; }
+#masthead .bh-nav-parent { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+#masthead .bh-caret { width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); display: inline-block; }
+#masthead .bh-submenu {
+  position: absolute; top: 100%; left: 50%; z-index: 1100; min-width: 220px; margin: 0; padding: 10px 0;
+  list-style: none; background: #fff; border-radius: 12px; box-shadow: 0 12px 32px rgba(0,0,0,.14);
+  opacity: 0; visibility: hidden; transform: translate(-50%, 8px);
+  transition: opacity .18s ease, transform .18s ease, visibility .18s;
+}
+#masthead .bh-has-sub:hover > .bh-submenu,
+#masthead .bh-has-sub:focus-within > .bh-submenu { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+#masthead .bh-submenu li { margin: 0; padding: 0; }
+#masthead .bh-submenu a { display: block; padding: 10px 22px; white-space: nowrap; color: #151515; font-size: 15px; }
+#masthead .bh-submenu a:hover { color: #075744; background: #edf6ec; }
+
+/* ---------- Carousels without Swiper JS: native swipe/scroll on small screens ---------- */
+@media (max-width: 900px) {
+  #content .swiper, #content .swiper-container {
+    overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+  }
+  #content .swiper-wrapper {
+    display: flex; width: auto !important; transform: none !important; gap: 16px;
+  }
+  #content .swiper-slide {
+    flex: 0 0 min(88%, 420px) !important; width: min(88%, 420px) !important; max-width: min(88%, 420px) !important;
+    margin-right: 0 !important; scroll-snap-align: start; height: auto;
+  }
+  #content .swiper-slide img { width: 100%; height: auto; }
+  #content .swiper-button-next, #content .swiper-button-prev { display: none; }
+}
