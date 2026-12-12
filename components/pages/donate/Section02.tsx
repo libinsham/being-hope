@@ -9,7 +9,7 @@ export default function Section02() {
               <div className="elementor-widget-container">
                 <div id="give-form-31-wrap" className="give-form-wrap give-display-onpage">
                   <div className="give_error give_warning sf-hidden" id="give_error_test_mode"></div>
-                  <form id="give-form-31-1" className="give-form give-form-31 give-form-type-multi" data-id="31-1" data-currency_symbol="$" data-currency_code="USD" data-currency_position="before" data-thousands_separator="," data-decimal_separator="." data-number_decimals="2" method="post">
+                  <form id="give-form-31-1" className="give-form give-form-31 give-form-type-multi" data-id="31-1" data-currency_symbol="₹" data-currency_code="USD" data-currency_position="before" data-thousands_separator="," data-decimal_separator="." data-number_decimals="2" method="post">
                     <span className="give-hidden" style={{"display": "none !important"}}></span>
                     <input type="hidden" />
                     <input type="hidden" />
@@ -22,26 +22,26 @@ export default function Section02() {
                     <input type="hidden" />
                     <div className="give-total-wrap">
                       <div className="give-donation-amount form-row-wide">
-                        <span className="give-currency-symbol give-currency-position-before">$</span>
+                        <span className="give-currency-symbol give-currency-position-before">₹</span>
                         <label className="give-hidden sf-hidden" htmlFor="give-amount">Donation Amount:</label>
                         <input className="give-text-input give-amount-top" id="give-amount" name="give-amount" type="text" inputMode="decimal" placeholder="" defaultValue="100.00" autoComplete="off" />
                       </div>
                     </div>
                     <ul id="give-donation-level-button-wrap" className="give-donation-levels-wrap give-list-inline">
                       <li>
-                        <button type="button" data-price-id="0" className="give-donation-level-btn give-btn give-btn-level-0" value="10.00" data-default="0">$10.00</button>
+                        <button type="button" data-price-id="0" className="give-donation-level-btn give-btn give-btn-level-0" value="10.00" data-default="0">₹10.00</button>
                       </li>
                       <li>
-                        <button type="button" data-price-id="1" className="give-donation-level-btn give-btn give-btn-level-1" value="25.00" data-default="0">$25.00</button>
+                        <button type="button" data-price-id="1" className="give-donation-level-btn give-btn give-btn-level-1" value="25.00" data-default="0">₹25.00</button>
                       </li>
                       <li>
-                        <button type="button" data-price-id="2" className="give-donation-level-btn give-btn give-btn-level-2" value="50.00" data-default="0">$50.00</button>
+                        <button type="button" data-price-id="2" className="give-donation-level-btn give-btn give-btn-level-2" value="50.00" data-default="0">₹50.00</button>
                       </li>
                       <li>
-                        <button type="button" data-price-id="3" className="give-donation-level-btn give-btn give-btn-level-3 give-default-level" value="100.00" data-default="1">$100.00</button>
+                        <button type="button" data-price-id="3" className="give-donation-level-btn give-btn give-btn-level-3 give-default-level" value="100.00" data-default="1">₹100.00</button>
                       </li>
                       <li>
-                        <button type="button" data-price-id="5" className="give-donation-level-btn give-btn give-btn-level-5" value="250.00" data-default="0">$250.00</button>
+                        <button type="button" data-price-id="5" className="give-donation-level-btn give-btn give-btn-level-5" value="250.00" data-default="0">₹250.00</button>
                       </li>
                       <li>
                         <button type="button" data-price-id="custom" className="give-donation-level-btn give-btn give-btn-level-custom" value="custom">Custom Amount</button>
@@ -109,7 +109,7 @@ export default function Section02() {
                         <p id="give-final-total-wrap" className="form-wrap">
                           <span className="give-donation-total-label">Donation Total:</span>
                           {" "}
-                          <span className="give-final-total-amount" data-total="100.00">$100.00</span>
+                          <span className="give-final-total-amount" data-total="100.00">₹ 100.00</span>
                         </p>
                         <input type="hidden" />
                         <input type="hidden" />
